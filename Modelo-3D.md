@@ -1,6 +1,6 @@
 # Modelo 3D
 
-A aba "Corpo em 3D" mostra uma figura proporcional construída com formas geométricas simples (cilindros, esferas e uma superfície de revolução para o tronco) — não é um modelo 3D importado, é montado em tempo real a partir das medidas.
+A aba "Corpo em 3D" mostra uma figura proporcional construída com formas geométricas simples (cilindros, esferas e uma superfície de revolução para o tronco) — não é um modelo 3D importado, é montado em tempo real a partir das medidas de cada avaliação.
 
 ## Como as proporções são calculadas
 
@@ -22,11 +22,14 @@ Quando o campo **Sexo** está marcado como **Feminino**, a figura recebe cabelo 
 |---|---|
 | Girar | Clique e arraste (ou toque e arraste no celular) |
 | Aproximar/afastar | Rolagem do mouse (scroll) |
-| Alternar avaliação | Botões "1ª avaliação" / "Reavaliação" / "Comparar" |
+| Ver uma avaliação isolada | Botões "1ª avaliação", "2ª avaliação", "3ª avaliação" ou "4ª avaliação" |
+| Comparar todas | Botão "Comparar" |
 | Girar automaticamente | Botão "Girar" (liga/desliga) |
 | Recentralizar | Botão "Centralizar" |
 
-No modo "Comparar", as duas figuras aparecem lado a lado: cinza-prata para a 1ª avaliação e roxo para a reavaliação.
+No modo **"Comparar"**, o site mostra lado a lado **todas as avaliações que tiverem alguma medida preenchida** — pode ser 1, 2, 3 ou 4 figuras, dependendo de quantas avaliações a aluna já tem. Cada figura usa uma cor diferente, em um gradiente que vai do prata (1ª avaliação) ao roxo (4ª avaliação), facilitando ver a ordem cronológica de relance. A legenda no canto do modelo mostra qual cor corresponde a qual avaliação.
+
+Se uma avaliação específica não tiver nenhuma medida preenchida, ela simplesmente não aparece no modo "Comparar" (não gera uma figura vazia), e o botão individual dela mostra o aviso "Sem medidas na [X]ª avaliação" se clicado.
 
 ## Requisitos técnicos
 

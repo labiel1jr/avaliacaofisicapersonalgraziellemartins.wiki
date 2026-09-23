@@ -1,4 +1,4 @@
-Welcome to the avaliacaofisicapersonalgraziellemartins wiki!# Avaliação Física — Studio Grazielle Martins
+# Avaliação Física — Studio Grazielle Martins
 
 Bem-vinda(o) à wiki do site de **avaliação física comparativa** do Studio Grazielle Martins.
 

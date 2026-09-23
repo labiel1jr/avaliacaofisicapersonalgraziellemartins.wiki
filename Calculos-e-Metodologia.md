@@ -70,7 +70,7 @@ Massa magra = peso − massa gorda
 
 ## Estimativa de evolução
 
-O site calcula o ritmo mensal de variação (massa gorda ou peso, dividido pelo número de meses entre as duas avaliações) e projeta, de forma linear, quantos meses faltariam para atingir a faixa saudável de IMC ou de % de gordura. Essa projeção é sempre apresentada como estimativa — o texto do relatório deixa isso explícito, já que o ritmo real tende a desacelerar com o tempo.
+O site calcula o ritmo mensal de variação (massa gorda ou peso, dividido pelo número de meses entre a primeira e a última avaliação preenchida) e projeta, de forma linear, quantos meses faltariam para atingir a faixa saudável de IMC ou de % de gordura. Essa projeção é sempre apresentada como estimativa — o texto do relatório deixa isso explícito, já que o ritmo real tende a desacelerar com o tempo.
 
 ## Nota geral (0 a 10)
 
@@ -81,6 +81,16 @@ Calculada somando/subtraindo pontos a partir de uma base de 5, considerando:
 - Número de circunferências musculares em aumento.
 
 O resultado final é limitado entre 0 e 10.
+
+## Qual avaliação é a "base" e qual é a "atual" (com até 4 avaliações)
+
+Com até 4 avaliações disponíveis, a interpretação técnica, os pontos positivos/atenção, a estimativa de evolução e a nota geral são sempre calculados comparando a **primeira avaliação preenchida** (base) com a **última avaliação preenchida** (atual) — ignorando avaliações vazias no meio do caminho. Por exemplo, se só a 1ª e a 3ª tiverem dados (a 2ª ficou em branco), a comparação é feita entre a 1ª e a 3ª normalmente.
+
+Já a tabela "Comparativo" e os gráficos de histórico mostram **todas** as avaliações preenchidas, não só a base e a atual — assim é possível ver a curva completa, mesmo que a análise textual foque no resultado geral (base → atual).
+
+## Gráficos de histórico
+
+Os gráficos de peso e de percentual de gordura no relatório plotam um ponto por avaliação preenchida (2 a 4 pontos). São desenhados diretamente em SVG (sem biblioteca de gráficos externa), com escala automática baseada nos valores mínimo e máximo de cada métrica. Se faltar dado suficiente para calcular o % de gordura em alguma avaliação específica, o ponto correspondente simplesmente não aparece, mas a linha continua conectando os pontos válidos.
 
 ## Limitações
 

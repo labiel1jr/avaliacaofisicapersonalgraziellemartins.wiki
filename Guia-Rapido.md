@@ -17,41 +17,49 @@ Preencha:
 
 Clique em **"Ir para a 1ª avaliação"**.
 
-## 3. Aba "1ª Avaliação"
+## 3. Abas de avaliação (1ª, 2ª, 3ª e 4ª)
 
-Preencha a data e todas as medidas que você tiver disponíveis (peso e as circunferências). Campos em branco simplesmente não entram nos cálculos que dependem deles — não precisa preencher tudo.
+O site guarda até **4 avaliações por aluna** — pense nelas como pontos de acompanhamento ao longo do tempo (ex.: a cada 6-8 semanas). Em cada aba, preencha a data e as medidas que tiver disponíveis; campos em branco simplesmente não entram nos cálculos que dependem deles.
 
-## 4. Aba "Reavaliação"
+**Botão "Puxar dados da próxima avaliação":** cada aba tem um botão que copia as *medidas* (não a data) de uma avaliação vizinha, para agilizar o preenchimento quando os valores mudaram pouco:
+- Na 1ª avaliação → puxa da 2ª
+- Na 2ª avaliação → puxa da 3ª
+- Na 3ª avaliação → puxa da 4ª
+- Na 4ª avaliação → puxa da 1ª (fecha o ciclo)
 
-Mesma lógica, mas com as medidas da nova avaliação. Se quiser agilizar, use o botão **"Copiar medidas da 1ª avaliação"** e só ajuste os valores que mudaram.
+Você não é obrigado a preencher as 4 — o relatório se adapta a quantas avaliações existirem (mínimo de 2 para ver o comparativo completo).
 
-## 5. Aba "Relatório"
+## 4. Aba "Relatório"
 
 O relatório é montado automaticamente, em tempo real, conforme os dados são preenchidos. Ele mostra:
-- Situação atual (IMC, RCQ, % de gordura, massa gorda/magra);
-- Tabela comparativa com as variações;
+- Situação atual (IMC, RCQ, % de gordura, massa gorda/magra) — sempre com base na avaliação mais recente preenchida;
+- Tabela comparativa com uma coluna por avaliação preenchida e a variação total (da primeira à última);
+- **Gráficos de histórico** de peso e de % de gordura, com um ponto por avaliação preenchida;
 - Interpretação técnica em texto;
 - Pontos positivos e pontos de atenção;
 - Estimativa de evolução;
 - Nota geral (0 a 10) com barras de progresso;
 - Recomendações e observações.
 
-## 6. Aba "Corpo em 3D"
+Com apenas 1 avaliação preenchida, o site mostra só a Situação Atual e pede para completar mais uma antes de gerar o comparativo.
 
-Veja a evolução em um modelo proporcional. Use os botões para alternar entre "1ª avaliação", "Reavaliação" ou "Comparar" lado a lado. Arraste para girar, role para aproximar.
+## 5. Aba "Corpo em 3D"
 
-## 7. Exportar ou salvar
+Veja a evolução em um modelo proporcional. Use os botões para escolher "1ª", "2ª", "3ª" ou "4ª avaliação" isoladamente, ou "Comparar" para ver lado a lado todas as avaliações que tiverem alguma medida preenchida (de 1 a 4 figuras, em um gradiente de cor prata → roxo, da mais antiga à mais recente). Arraste para girar, role para aproximar.
+
+## 6. Exportar ou salvar
 
 No topo da página:
 - **Gerar PDF** — baixa o relatório completo, pronto para enviar à aluna;
 - **Ficha em JPG** — baixa como imagem única;
 - **Salvar dados (.txt)** — guarda os dados preenchidos em um arquivo, com o nome da aluna;
-- **Carregar .txt** — reabre um arquivo salvo anteriormente, por exemplo para lançar uma nova reavaliação no futuro.
+- **Carregar .txt** — reabre um arquivo salvo anteriormente, por exemplo para lançar uma nova avaliação no futuro.
 
 > Veja mais detalhes em [Exportação (PDF, JPG, TXT)](Exportacao-PDF-JPG-TXT).
 
 ## Dica de fluxo de trabalho
 
 Para acompanhar uma aluna ao longo do tempo:
-1. Faça a avaliação inicial e salve o `.txt`.
-2. Na próxima reavaliação, carregue o `.txt` salvo, mova os dados que estavam em "Reavaliação" para "1ª Avaliação" (ou preencha a nova reavaliação por cima) e salve novamente com outro nome ou data.
+1. Faça a 1ª avaliação e salve o `.txt`.
+2. Na próxima visita, carregue o `.txt` salvo, preencha a 2ª avaliação (use "Puxar dados" se os valores mudaram pouco) e salve novamente.
+3. Repita para a 3ª e a 4ª avaliação. A cada nova avaliação preenchida, o relatório e os gráficos de histórico se atualizam sozinhos.
