@@ -27,7 +27,7 @@ Quando o campo **Sexo** está marcado como **Feminino**, a figura recebe cabelo 
 | Girar automaticamente | Botão "Girar" (liga/desliga) |
 | Recentralizar | Botão "Centralizar" |
 
-No modo **"Comparar"**, o site mostra lado a lado **todas as avaliações que tiverem alguma medida preenchida** — pode ser 1, 2, 3 ou 4 figuras, dependendo de quantas avaliações a aluna já tem. Cada figura usa uma cor diferente, em um gradiente que vai do prata (1ª avaliação) ao roxo (4ª avaliação), facilitando ver a ordem cronológica de relance. A legenda no canto do modelo mostra qual cor corresponde a qual avaliação.
+No modo **"Comparar"**, o site mostra lado a lado **todas as avaliações que tiverem alguma medida preenchida** — pode ser de 1 a 6 figuras, dependendo de quantas avaliações a aluna já tem. Cada figura usa uma cor diferente, em um gradiente que vai do prata (1ª avaliação) ao roxo (6ª avaliação), facilitando ver a ordem cronológica de relance. A legenda no canto do modelo mostra qual cor corresponde a qual avaliação.
 
 Se uma avaliação específica não tiver nenhuma medida preenchida, ela simplesmente não aparece no modo "Comparar" (não gera uma figura vazia), e o botão individual dela mostra o aviso "Sem medidas na [X]ª avaliação" se clicado.
 

@@ -19,13 +19,15 @@ Clique em **"Ir para a 1ª avaliação"**.
 
 ## 3. Abas de avaliação (1ª, 2ª, 3ª e 4ª)
 
-O site guarda até **4 avaliações por aluna** — pense nelas como pontos de acompanhamento ao longo do tempo (ex.: a cada 6-8 semanas). Em cada aba, preencha a data e as medidas que tiver disponíveis; campos em branco simplesmente não entram nos cálculos que dependem deles.
+O site guarda até **6 avaliações por aluna** — pense nelas como pontos de acompanhamento ao longo do tempo (ex.: a cada 6-8 semanas). Em cada aba, preencha a data e as medidas que tiver disponíveis; campos em branco simplesmente não entram nos cálculos que dependem deles.
 
 **Botão "Puxar dados da próxima avaliação":** cada aba tem um botão que copia as *medidas* (não a data) de uma avaliação vizinha, para agilizar o preenchimento quando os valores mudaram pouco:
 - Na 1ª avaliação → puxa da 2ª
 - Na 2ª avaliação → puxa da 3ª
 - Na 3ª avaliação → puxa da 4ª
-- Na 4ª avaliação → puxa da 1ª (fecha o ciclo)
+- Na 4ª avaliação → puxa da 5ª
+- Na 5ª avaliação → puxa da 6ª
+- Na 6ª avaliação → puxa da 1ª (fecha o ciclo)
 
 Você não é obrigado a preencher as 4 — o relatório se adapta a quantas avaliações existirem (mínimo de 2 para ver o comparativo completo).
 
@@ -45,7 +47,7 @@ Com apenas 1 avaliação preenchida, o site mostra só a Situação Atual e pede
 
 ## 5. Aba "Corpo em 3D"
 
-Veja a evolução em um modelo proporcional. Use os botões para escolher "1ª", "2ª", "3ª" ou "4ª avaliação" isoladamente, ou "Comparar" para ver lado a lado todas as avaliações que tiverem alguma medida preenchida (de 1 a 4 figuras, em um gradiente de cor prata → roxo, da mais antiga à mais recente). Arraste para girar, role para aproximar.
+Veja a evolução em um modelo proporcional. Use os botões para escolher "1ª", "2ª", "3ª", "4ª", "5ª" ou "6ª avaliação" isoladamente, ou "Comparar" para ver lado a lado todas as avaliações que tiverem alguma medida preenchida (de 1 a 6 figuras, em um gradiente de cor prata → roxo, da mais antiga à mais recente). Arraste para girar, role para aproximar.
 
 ## 6. Exportar ou salvar
 

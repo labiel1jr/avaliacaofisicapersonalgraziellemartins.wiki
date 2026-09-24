@@ -12,16 +12,16 @@ Primeira coisa que o usuário vê: logo do studio, mensagem de boas-vindas e um 
 
 ## Abas de avaliação (1ª, 2ª, 3ª e 4ª)
 
-Até **4 avaliações por aluna**, cada uma com seu próprio formulário: data + 15 medidas corporais (peso, pescoço, ombros, tórax, busto, braços, antebraço, abdômen, cintura, quadril, coxas, panturrilhas), organizadas por região do corpo. Nenhum campo é obrigatório — o relatório se adapta ao que for preenchido, mesmo que alguma avaliação intermediária fique em branco (ex.: só 1ª e 3ª preenchidas).
+Até **6 avaliações por aluna**, cada uma com seu próprio formulário: data + 15 medidas corporais (peso, pescoço, ombros, tórax, busto, braços, antebraço, abdômen, cintura, quadril, coxas, panturrilhas), organizadas por região do corpo. Nenhum campo é obrigatório — o relatório se adapta ao que for preenchido, mesmo que alguma avaliação intermediária fique em branco (ex.: só 1ª e 3ª preenchidas).
 
-**Botão "Puxar dados da próxima avaliação"**, presente em cada uma das 4 abas, copia as medidas (não a data) de uma avaliação vizinha, em um ciclo: 1ª ← 2ª ← 3ª ← 4ª ← 1ª (a 4ª puxa da 1ª, fechando o ciclo). Útil para agilizar o preenchimento quando os valores mudaram pouco de uma avaliação para outra.
+**Botão "Puxar dados da próxima avaliação"**, presente em cada uma das 4 abas, copia as medidas (não a data) de uma avaliação vizinha, em um ciclo: 1ª ← 2ª ← 3ª ← 4ª ← 5ª ← 6ª ← 1ª (a 4ª puxa da 1ª, fechando o ciclo). Útil para agilizar o preenchimento quando os valores mudaram pouco de uma avaliação para outra.
 
 ## Aba Relatório
 
 Gerado automaticamente e atualizado a cada tecla digitada. Seções:
 
 1. **Situação atual** — cards de IMC, RCQ, % de gordura, massa gorda e massa magra, sempre com base na avaliação mais recente preenchida, cada um com sua classificação;
-2. **Comparativo** — tabela com uma coluna por avaliação preenchida (2 a 4) e uma coluna de variação total (da primeira à última avaliação preenchida), com ▲/▼ e cor (verde = melhora, vermelho = piora, azul = neutro);
+2. **Comparativo** — tabela com uma coluna por avaliação preenchida (2 a 6) e uma coluna de variação total (da primeira à última avaliação preenchida), com ▲/▼ e cor (verde = melhora, vermelho = piora, azul = neutro);
 3. **Histórico** — dois gráficos de linha (peso e percentual de gordura), com um ponto por avaliação preenchida, mostrando a curva de evolução ao longo do tempo;
 4. **Interpretação técnica** — texto em linguagem profissional, gerado por regras (não por IA em tempo real), cobrindo cenários como recomposição corporal, perda de massa magra, possível retenção hídrica, inconsistência entre medidas, etc.;
 5. **Pontos positivos** e **pontos de atenção** — listas automáticas;
@@ -37,7 +37,7 @@ Veja as fórmulas exatas em [Cálculos e Metodologia](Calculos-e-Metodologia).
 
 ## Aba Corpo em 3D
 
-Modelo proporcional feito com primitivas 3D (cilindros, esferas), sem depender de nenhum modelo externo — um botão por avaliação (1ª a 4ª) mais um modo "Comparar" que mostra lado a lado todas as avaliações preenchidas (de 1 a 4 figuras), em um gradiente de cor prata → roxo da mais antiga à mais recente. Veja detalhes em [Modelo 3D](Modelo-3D).
+Modelo proporcional feito com primitivas 3D (cilindros, esferas), sem depender de nenhum modelo externo — um botão por avaliação (1ª a 6ª) mais um modo "Comparar" que mostra lado a lado todas as avaliações preenchidas (de 1 a 6 figuras), em um gradiente de cor prata → roxo da mais antiga à mais recente. Veja detalhes em [Modelo 3D](Modelo-3D).
 
 ## Aba Dados (JSON)
 

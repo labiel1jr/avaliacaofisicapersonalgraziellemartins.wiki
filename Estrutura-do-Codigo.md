@@ -15,7 +15,7 @@ index.html
 │   ├── #welcome — tela de boas-vindas
 │   └── #app — aplicação principal
 │       ├── <header class="top"> — logo + botões de exportar
-│       ├── <nav class="tabs"> — as 8 abas
+│       ├── <nav class="tabs"> — as 10 abas
 │       ├── <section id="p-aluno"> — formulário do aluno
 │       ├── <section id="p-av1"> — formulário 1ª avaliação
 │       ├── <section id="p-av2"> — formulário 2ª avaliação
@@ -33,7 +33,7 @@ Cada uma das 4 abas de avaliação tem um botão "Puxar dados da [X]ª avaliaç�
 
 | Nº | Seção | O que faz |
 |---|---|---|
-| 1 | Modelo de dados | Define `MEASURES` (lista de medidas), `OBJETIVOS`, `AVAL_KEYS`/`AVAL_LABELS`/`AVAL_COLORS` (as 4 avaliações) e o objeto global `data` |
+| 1 | Modelo de dados | Define `MEASURES` (lista de medidas), `OBJETIVOS`, `AVAL_KEYS`/`AVAL_LABELS`/`AVAL_COLORS` (as 6 avaliações) e o objeto global `data` |
 | 2 | Utilitários | Funções de formatação de número, data, período, etc. |
 | 3 | Cálculos | `imc()`, `rcq()`, `navyBf()` (% de gordura), `classImc()`, `classRcq()`, `classBf()`, `riskWaist()`, `derive()` |
 | 4 | Análise comparativa | `analyze()` — compara a primeira e a última avaliação preenchida (`filledAvalKeys()`) e gera todo o texto do relatório (interpretação, pontos positivos/atenção, estimativas, recomendações, observações, nota geral) |
@@ -41,7 +41,7 @@ Cada uma das 4 abas de avaliação tem um botão "Puxar dados da [X]ª avaliaç�
 | 6 | Formulário | `buildAvalForm()`, `buildObjetivosBox()`, `formToData()`, `dataToForm()`, `mergeData()` |
 | 7 | Abas | `selectTab()` — controla qual aba está visível |
 | 8 | Arquivos (TXT, PDF, JPG) | `offerFile()`, `txtPayload()`, `parseTxt()`, geração de PDF/JPG via `html2canvas` + `jsPDF` |
-| 9 | Modelo 3D | Objeto `three` — inicialização da cena, `profile()` (converte medidas em proporções), `figure()` (monta o boneco 3D, com cabelo se sexo=F), `update()` (desenha 1 a 4 figuras no modo Comparar) |
+| 9 | Modelo 3D | Objeto `three` — inicialização da cena, `profile()` (converte medidas em proporções), `figure()` (monta o boneco 3D, com cabelo se sexo=F), `update()` (desenha 1 a 6 figuras no modo Comparar) |
 | 10 | Ações auxiliares | `pullFromNext()` (puxar dados entre avaliações), limpar tudo, preencher exemplo |
 | 11 | Inicialização | Bootstraps: constrói os 4 formulários de avaliação, carrega dados salvos, liga os listeners de eventos |
 

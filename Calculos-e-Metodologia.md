@@ -82,15 +82,15 @@ Calculada somando/subtraindo pontos a partir de uma base de 5, considerando:
 
 O resultado final é limitado entre 0 e 10.
 
-## Qual avaliação é a "base" e qual é a "atual" (com até 4 avaliações)
+## Qual avaliação é a "base" e qual é a "atual" (com até 6 avaliações)
 
-Com até 4 avaliações disponíveis, a interpretação técnica, os pontos positivos/atenção, a estimativa de evolução e a nota geral são sempre calculados comparando a **primeira avaliação preenchida** (base) com a **última avaliação preenchida** (atual) — ignorando avaliações vazias no meio do caminho. Por exemplo, se só a 1ª e a 3ª tiverem dados (a 2ª ficou em branco), a comparação é feita entre a 1ª e a 3ª normalmente.
+Com até 6 avaliações disponíveis, a interpretação técnica, os pontos positivos/atenção, a estimativa de evolução e a nota geral são sempre calculados comparando a **primeira avaliação preenchida** (base) com a **última avaliação preenchida** (atual) — ignorando avaliações vazias no meio do caminho. Por exemplo, se só a 1ª e a 3ª tiverem dados (a 2ª ficou em branco), a comparação é feita entre a 1ª e a 3ª normalmente.
 
 Já a tabela "Comparativo" e os gráficos de histórico mostram **todas** as avaliações preenchidas, não só a base e a atual — assim é possível ver a curva completa, mesmo que a análise textual foque no resultado geral (base → atual).
 
 ## Gráficos de histórico
 
-Os gráficos de peso e de percentual de gordura no relatório plotam um ponto por avaliação preenchida (2 a 4 pontos). São desenhados diretamente em SVG (sem biblioteca de gráficos externa), com escala automática baseada nos valores mínimo e máximo de cada métrica. Se faltar dado suficiente para calcular o % de gordura em alguma avaliação específica, o ponto correspondente simplesmente não aparece, mas a linha continua conectando os pontos válidos.
+Os gráficos de peso e de percentual de gordura no relatório plotam um ponto por avaliação preenchida (2 a 6 pontos). São desenhados diretamente em SVG (sem biblioteca de gráficos externa), com escala automática baseada nos valores mínimo e máximo de cada métrica. Se faltar dado suficiente para calcular o % de gordura em alguma avaliação específica, o ponto correspondente simplesmente não aparece, mas a linha continua conectando os pontos válidos.
 
 ## Limitações
 
